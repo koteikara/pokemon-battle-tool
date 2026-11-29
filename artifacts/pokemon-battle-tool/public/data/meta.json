@@ -1,7 +1,7 @@
 {
   "source": "champions-derived",
   "game": "pokemon-champions",
-  "updatedAt": "2026-11-28T02:18:58.622Z",
+  "updatedAt": "2026-11-29T00:52:45.695Z",
   "pokemon": {},
   "moves": {},
   "abilities": {},
@@ -1218,6 +1218,19 @@
     },
     {
       "members": [
+        "イエッサン",
+        "カメックス",
+        "キラフロル",
+        "カバルドン",
+        "メガニウム",
+        "ヌメルゴン"
+      ],
+      "rank": 280,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
         "リザードン",
         "アシレーヌ",
         "メタグロス",
@@ -1837,6 +1850,19 @@
         "ミミッキュ"
       ],
       "rank": 658,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "ビビヨン",
+        "イダイトウ",
+        "クチート",
+        "ゲッコウガ",
+        "ブリジュラス",
+        "ミミッキュ"
+      ],
+      "rank": 660,
       "rating": 0,
       "source": "public-pattern"
     },
