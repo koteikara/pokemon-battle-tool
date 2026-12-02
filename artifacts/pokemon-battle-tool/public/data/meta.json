@@ -1,12 +1,987 @@
 {
   "source": "champions-derived",
   "game": "pokemon-champions",
-  "updatedAt": "2026-12-01T09:07:25.871Z",
+  "updatedAt": "2026-12-02T15:49:55.490Z",
   "pokemon": {},
   "moves": {},
   "abilities": {},
   "items": {},
   "teamPatterns": [
+    {
+      "members": [
+        "ルカリオ",
+        "イダイトウ",
+        "ガブリアス",
+        "カビゴン",
+        "キュウコン",
+        "リザードン"
+      ],
+      "rank": 1,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "ルカリオ",
+        "イダイトウ",
+        "ガブリアス",
+        "カビゴン",
+        "キュウコン",
+        "リザードン"
+      ],
+      "rank": 2,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "カバルドン",
+        "ルカリオ",
+        "アーマーガア",
+        "イエッサン",
+        "ゲンガー",
+        "ギャラドス"
+      ],
+      "rank": 4,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "リザードン",
+        "マンムー",
+        "ブリジュラス",
+        "ミミッキュ",
+        "アシレーヌ",
+        "ムクホーク"
+      ],
+      "rank": 5,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "ブリジュラス",
+        "ミミッキュ",
+        "メタグロス",
+        "アシレーヌ",
+        "キラフロル",
+        "ガブリアス"
+      ],
+      "rank": 6,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "イダイトウ",
+        "スコヴィラン",
+        "ガルーラ",
+        "メタモン",
+        "サーフゴー",
+        "ピクシー"
+      ],
+      "rank": 8,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "フシギバナ",
+        "ハラバリー",
+        "アーマーガア",
+        "キラフロル",
+        "ゲッコウガ",
+        "ガブリアス"
+      ],
+      "rank": 9,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "ルカリオ",
+        "オオニューラ",
+        "イダイトウ",
+        "ブリジュラス",
+        "ゲッコウガ",
+        "バイバニラ"
+      ],
+      "rank": 10,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "サーフゴー",
+        "ゴリランダー",
+        "カイリュー",
+        "ヤドキング",
+        "バンギラス",
+        "ハラバリー"
+      ],
+      "rank": 12,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "グソクムシャ",
+        "ニンフィア",
+        "ガブリアス",
+        "セグレイブ",
+        "ロトム",
+        "スターミー"
+      ],
+      "rank": 28,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "ルカリオ",
+        "カイリュー",
+        "カバルドン",
+        "マスカーニャ",
+        "エースバーン",
+        "アシレーヌ"
+      ],
+      "rank": 30,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "ゴリランダー",
+        "カイリュー",
+        "サーフゴー",
+        "バンギラス",
+        "カバルドン",
+        "ドヒドイデ"
+      ],
+      "rank": 61,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "ゲンガー",
+        "ガブリアス",
+        "アーマーガア",
+        "グソクムシャ",
+        "フラエッテ",
+        "イエッサン"
+      ],
+      "rank": 63,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "グソクムシャ",
+        "サーフゴー",
+        "カビゴン",
+        "ガブリアス",
+        "ミミッキュ",
+        "カイリュー"
+      ],
+      "rank": 81,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "カバルドン",
+        "カイリュー",
+        "ルカリオ",
+        "イダイトウ",
+        "ブリジュラス",
+        "キラフロル"
+      ],
+      "rank": 82,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "ガブリアス",
+        "キラフロル",
+        "アシレーヌ",
+        "メタグロス",
+        "ブリジュラス",
+        "ミミッキュ"
+      ],
+      "rank": 92,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "フラエッテ",
+        "ラウドボーン",
+        "ブラッキー",
+        "ドヒドイデ",
+        "アーマーガア",
+        "ガブリアス"
+      ],
+      "rank": 100,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "ピクシー",
+        "バンギラス",
+        "ボーマンダ",
+        "ドリュウズ",
+        "ドヒドイデ",
+        "スコヴィラン"
+      ],
+      "rank": 107,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "メガニウム",
+        "エースバーン",
+        "ブラッキー",
+        "カバルドン",
+        "ミミッキュ",
+        "ライチュウ"
+      ],
+      "rank": 119,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "フシギバナ",
+        "リザードン",
+        "ブラッキー",
+        "メタモン",
+        "ブリムオン",
+        "アーマーガア"
+      ],
+      "rank": 129,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "バシャーモ",
+        "ゲンガー",
+        "ロトム",
+        "ブリジュラス",
+        "イダイトウ",
+        "セグレイブ"
+      ],
+      "rank": 141,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "ドヒドイデ",
+        "ブラッキー",
+        "スコヴィラン",
+        "ガブリアス",
+        "サーフゴー",
+        "メタモン"
+      ],
+      "rank": 147,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "リザードン",
+        "ルカリオ",
+        "ガブリアス",
+        "ギャラドス",
+        "バイバニラ",
+        "ハッサム"
+      ],
+      "rank": 158,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "フラエッテ",
+        "ガブリアス",
+        "イダイトウ",
+        "グソクムシャ",
+        "ブラッキー",
+        "ラウドボーン"
+      ],
+      "rank": 166,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "マンムー",
+        "リザードン",
+        "アシレーヌ",
+        "ミミッキュ",
+        "ブリジュラス",
+        "マフォクシー"
+      ],
+      "rank": 173,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "イダイトウ",
+        "カバルドン",
+        "ルカリオ",
+        "フラエッテ",
+        "ブリジュラス",
+        "マスカーニャ"
+      ],
+      "rank": 174,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "ガブリアス",
+        "ルカリオ",
+        "ミミッキュ",
+        "クエスパトラ",
+        "カビゴン",
+        "ゲッコウガ"
+      ],
+      "rank": 179,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "エルフーン",
+        "イダイトウ",
+        "セグレイブ",
+        "メタグロス",
+        "ロトム",
+        "ミミッキュ"
+      ],
+      "rank": 190,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "ゴリランダー",
+        "ルカリオ",
+        "カイリュー",
+        "ブリジュラス",
+        "アシレーヌ",
+        "イダイトウ"
+      ],
+      "rank": 193,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "ドヒドイデ",
+        "バンギラス",
+        "エアームド",
+        "ヤドキング",
+        "メガニウム",
+        "カメックス"
+      ],
+      "rank": 195,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "クチート",
+        "リザードン",
+        "ガブリアス",
+        "アシレーヌ",
+        "ミミッキュ",
+        "ゲッコウガ"
+      ],
+      "rank": 205,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "グソクムシャ",
+        "ルカリオ",
+        "ガブリアス",
+        "イダイトウ",
+        "ブリジュラス",
+        "メタモン"
+      ],
+      "rank": 208,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "スコヴィラン",
+        "イダイトウ",
+        "カビゴン",
+        "セグレイブ",
+        "ライチュウ",
+        "アシレーヌ"
+      ],
+      "rank": 212,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "ルカリオ",
+        "カバルドン",
+        "カメックス",
+        "ゴリランダー",
+        "エンニュート",
+        "ゾロアーク"
+      ],
+      "rank": 237,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "カバルドン",
+        "エースバーン",
+        "アシレーヌ",
+        "ボーマンダ",
+        "グソクムシャ",
+        "サーフゴー"
+      ],
+      "rank": 239,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "メタグロス",
+        "リザードン",
+        "ミミッキュ",
+        "アシレーヌ",
+        "ブリジュラス",
+        "ガブリアス"
+      ],
+      "rank": 244,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "パーモット",
+        "リザードン",
+        "ガブリアス",
+        "アシレーヌ",
+        "ミミッキュ",
+        "セグレイブ"
+      ],
+      "rank": 275,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "キラフロル",
+        "ミミッキュ",
+        "サザンドラ",
+        "ニンフィア",
+        "グソクムシャ",
+        "ガブリアス"
+      ],
+      "rank": 286,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "ゲッコウガ",
+        "カイリュー",
+        "ハッサム",
+        "ガブリアス",
+        "ピクシー",
+        "ギルガルド"
+      ],
+      "rank": 296,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "ムクホーク",
+        "イダイトウ",
+        "ドドゲザン",
+        "ウツボット",
+        "パーモット",
+        "ブリジュラス"
+      ],
+      "rank": 425,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "リーフィア",
+        "ブラッキー",
+        "キュウコン",
+        "メガニウム",
+        "ゲンガー",
+        "ガブリアス"
+      ],
+      "rank": 476,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "ドラミドロ",
+        "ヤドキング",
+        "カバルドン",
+        "アーマーガア",
+        "ドドゲザン",
+        "リザードン"
+      ],
+      "rank": 479,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "フラエッテ",
+        "アーマーガア",
+        "ドヒドイデ",
+        "マスカーニャ",
+        "ガブリアス",
+        "マフォクシー"
+      ],
+      "rank": 497,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "スコヴィラン",
+        "ガブリアス",
+        "ピクシー",
+        "マフォクシー",
+        "サーフゴー",
+        "ドヒドイデ"
+      ],
+      "rank": 511,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "ライチュウ",
+        "セグレイブ",
+        "ウツボット",
+        "アシレーヌ",
+        "イエッサン",
+        "アーマーガア"
+      ],
+      "rank": 614,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "ウツボット",
+        "スコヴィラン",
+        "イダイトウ",
+        "ゲッコウガ",
+        "ギャラドス",
+        "ブリジュラス"
+      ],
+      "rank": 669,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "ボーマンダ",
+        "ガブリアス",
+        "ブリジュラス",
+        "アシレーヌ",
+        "マフォクシー",
+        "ギルガルド"
+      ],
+      "rank": 697,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "ルカリオ",
+        "サーフゴー",
+        "カバルドン",
+        "ゴリランダー",
+        "アシレーヌ",
+        "ボーマンダ"
+      ],
+      "rank": 701,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "ガブリアス",
+        "メタグロス",
+        "ロトム",
+        "ソウブレイズ",
+        "フラエッテ",
+        "イエッサン"
+      ],
+      "rank": 702,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "ブラッキー",
+        "カイリュー",
+        "ガブリアス",
+        "ゴリランダー",
+        "ハラバリー",
+        "ゲンガー"
+      ],
+      "rank": 705,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "マスカーニャ",
+        "ラウドボーン",
+        "フラエッテ",
+        "エンペルト",
+        "ガブリアス",
+        "ギャラドス"
+      ],
+      "rank": 730,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "フラエッテ",
+        "オリーヴァ",
+        "ギャラドス",
+        "ピクシー",
+        "サーフゴー",
+        "クエスパトラ"
+      ],
+      "rank": 739,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "ウルガモス",
+        "カメックス",
+        "ゲンガー",
+        "カイリュー",
+        "エアームド",
+        "オーロンゲ"
+      ],
+      "rank": 759,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "ムクホーク",
+        "ブリジュラス",
+        "カイリュー",
+        "ミミッキュ",
+        "イダイトウ",
+        "マスカーニャ"
+      ],
+      "rank": 764,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "ラグラージ",
+        "ブリジュラス",
+        "ペリッパー",
+        "イダイトウ",
+        "グソクムシャ",
+        "フラエッテ"
+      ],
+      "rank": 767,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "キラフロル",
+        "ハッサム",
+        "リザードン",
+        "アシレーヌ",
+        "ガブリアス",
+        "ミミッキュ"
+      ],
+      "rank": 772,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "グソクムシャ",
+        "キラフロル",
+        "ドラパルト",
+        "アシレーヌ",
+        "ウルガモス",
+        "グライオン"
+      ],
+      "rank": 775,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "メタグロス",
+        "ガブリアス",
+        "マスカーニャ",
+        "アシレーヌ",
+        "リザードン",
+        "ミミッキュ"
+      ],
+      "rank": 799,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "ミミロップ",
+        "メタグロス",
+        "ガブリアス",
+        "アシレーヌ",
+        "ミミッキュ",
+        "ロトム"
+      ],
+      "rank": 823,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "ゲンガー",
+        "マスカーニャ",
+        "エルフーン",
+        "アーマーガア",
+        "バシャーモ",
+        "スターミー"
+      ],
+      "rank": 850,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "ガブリアス",
+        "グソクムシャ",
+        "スターミー",
+        "マスカーニャ",
+        "ニンフィア",
+        "ソウブレイズ"
+      ],
+      "rank": 874,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "フラエッテ",
+        "ドヒドイデ",
+        "ヤミラミ",
+        "ダイケンキ",
+        "ウルガモス",
+        "カビゴン"
+      ],
+      "rank": 875,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "フラエッテ",
+        "ヤドキング",
+        "アーマーガア",
+        "ガブリアス",
+        "ダイケンキ",
+        "バシャーモ"
+      ],
+      "rank": 940,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "ボーマンダ",
+        "オオニューラ",
+        "ラグラージ",
+        "サーフゴー",
+        "ペリッパー",
+        "ブリジュラス"
+      ],
+      "rank": 9,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "サーナイト",
+        "イエッサン",
+        "グレンアルマ",
+        "オオニューラ",
+        "カメックス",
+        "エルフーン"
+      ],
+      "rank": 47,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "フラエッテ",
+        "オオニューラ",
+        "カイリュー",
+        "ドドゲザン",
+        "ゴリランダー",
+        "サーフゴー"
+      ],
+      "rank": 142,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "エルフーン",
+        "メタグロス",
+        "ジャラランガ",
+        "イエッサン",
+        "ブリジュラス",
+        "ガオガエン"
+      ],
+      "rank": 172,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "ニャオニクス",
+        "ハリーマン",
+        "クレッフィ",
+        "マフォクシー",
+        "ピクシー",
+        "アブソル"
+      ],
+      "rank": 207,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "リキキリン",
+        "ドドゲザン",
+        "ニンフィア",
+        "リザードン",
+        "オオニューラ",
+        "カメックス"
+      ],
+      "rank": 255,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "カイリュー",
+        "ユキメノコ",
+        "ドドゲザン",
+        "イダイトウ",
+        "オオニューラ",
+        "ガブリアス"
+      ],
+      "rank": 267,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "ゴルーグ",
+        "リキキリン",
+        "ガオガエン",
+        "ニンフィア",
+        "オオニューラ",
+        "リザードン"
+      ],
+      "rank": 268,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "プテラ",
+        "ガブリアス",
+        "オオニューラ",
+        "リキキリン",
+        "ドドゲザン",
+        "リザードン"
+      ],
+      "rank": 300,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "イエッサン",
+        "オオニューラ",
+        "カメックス",
+        "グレンアルマ",
+        "イッカネズミ",
+        "リキキリン"
+      ],
+      "rank": 592,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "サーナイト",
+        "イエッサン",
+        "エルフーン",
+        "ウインディ",
+        "ガブリアス",
+        "エンペルト"
+      ],
+      "rank": 722,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "ジャラランガ",
+        "グソクムシャ",
+        "ブリジュラス",
+        "ペリッパー",
+        "ヤミラミ",
+        "イダイトウ"
+      ],
+      "rank": 898,
+      "rating": 0,
+      "source": "public-pattern"
+    },
     {
       "members": [
         "アシレーヌ",
@@ -1720,6 +2695,19 @@
         "フラエッテ"
       ],
       "rank": 579,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "リーフィア",
+        "ブラッキー",
+        "キュウコン",
+        "メガニウム",
+        "ゲンガー",
+        "ガブリアス"
+      ],
+      "rank": 600,
       "rating": 0,
       "source": "public-pattern"
     },
@@ -24946,6 +25934,8 @@
     "SVランクマッチ・ranked_teams・scarlet-violet由来データは利用していません。"
   ],
   "sourceUrls": [
+    "https://champs.pokedb.tokyo/opendata/s8_single_ranked_teams.json",
+    "https://champs.pokedb.tokyo/opendata/s8_double_ranked_teams.json",
     "https://champs.pokedb.tokyo/opendata/s7_single_ranked_teams.json",
     "https://champs.pokedb.tokyo/opendata/s7_double_ranked_teams.json",
     "https://champs.pokedb.tokyo/opendata/s6_single_ranked_teams.json",
