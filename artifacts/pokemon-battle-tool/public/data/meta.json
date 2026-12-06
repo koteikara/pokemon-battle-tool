@@ -1,7 +1,7 @@
 {
   "source": "champions-derived",
   "game": "pokemon-champions",
-  "updatedAt": "2026-12-05T02:07:51.966Z",
+  "updatedAt": "2026-12-06T01:19:10.026Z",
   "pokemon": {},
   "moves": {},
   "abilities": {},
@@ -61,12 +61,12 @@
     },
     {
       "members": [
-        "ブリジュラス",
-        "ミミッキュ",
-        "メタグロス",
-        "アシレーヌ",
+        "ガブリアス",
         "キラフロル",
-        "ガブリアス"
+        "アシレーヌ",
+        "メタグロス",
+        "ブリジュラス",
+        "ミミッキュ"
       ],
       "rank": 6,
       "rating": 0,
@@ -108,6 +108,19 @@
         "バイバニラ"
       ],
       "rank": 10,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "グソクムシャ",
+        "ヤドキング",
+        "オーロンゲ",
+        "ゾロアーク",
+        "ガブリアス",
+        "ロトム"
+      ],
+      "rank": 11,
       "rating": 0,
       "source": "public-pattern"
     },
@@ -633,6 +646,19 @@
     },
     {
       "members": [
+        "カバルドン",
+        "ボーマンダ",
+        "サーフゴー",
+        "アシレーヌ",
+        "ルカリオ",
+        "ゴリランダー"
+      ],
+      "rank": 161,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
         "フラエッテ",
         "ガブリアス",
         "イダイトウ",
@@ -979,6 +1005,19 @@
         "ペリッパー"
       ],
       "rank": 259,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "カバルドン",
+        "ヤドキング",
+        "メタグロス",
+        "アシレーヌ",
+        "ガブリアス",
+        "ダイケンキ"
+      ],
+      "rank": 263,
       "rating": 0,
       "source": "public-pattern"
     },
@@ -1356,6 +1395,19 @@
         "セグレイブ"
       ],
       "rank": 640,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "カバルドン",
+        "ルカリオ",
+        "ビビヨン",
+        "マスカーニャ",
+        "アシレーヌ",
+        "イダイトウ"
+      ],
+      "rank": 649,
       "rating": 0,
       "source": "public-pattern"
     },
@@ -2110,6 +2162,19 @@
         "リザードン"
       ],
       "rank": 300,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "ゲンガー",
+        "ガオガエン",
+        "ゴリランダー",
+        "アシレーヌ",
+        "オオニューラ",
+        "ライチュウ"
+      ],
+      "rank": 469,
       "rating": 0,
       "source": "public-pattern"
     },
