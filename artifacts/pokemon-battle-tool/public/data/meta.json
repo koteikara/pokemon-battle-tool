@@ -1,7 +1,7 @@
 {
   "source": "champions-derived",
   "game": "pokemon-champions",
-  "updatedAt": "2026-12-06T01:19:10.026Z",
+  "updatedAt": "2026-12-07T01:33:22.586Z",
   "pokemon": {},
   "moves": {},
   "abilities": {},
@@ -407,6 +407,19 @@
         "ゲンガー"
       ],
       "rank": 85,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "ボーマンダ",
+        "メタモン",
+        "エースバーン",
+        "ブリジュラス",
+        "フシギバナ",
+        "ダイケンキ"
+      ],
+      "rank": 90,
       "rating": 0,
       "source": "public-pattern"
     },
@@ -1187,6 +1200,19 @@
         "メタグロス"
       ],
       "rank": 378,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "ペリッパー",
+        "ラグラージ",
+        "ブリジュラス",
+        "ドラパルト",
+        "フシギバナ",
+        "コノヨザル"
+      ],
+      "rank": 394,
       "rating": 0,
       "source": "public-pattern"
     },
@@ -2063,6 +2089,32 @@
     },
     {
       "members": [
+        "ペンドラー",
+        "フラエッテ",
+        "ゴリランダー",
+        "ガオガエン",
+        "コノヨザル",
+        "サーフゴー"
+      ],
+      "rank": 152,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "ゴリランダー",
+        "ガブリアス",
+        "ウルガモス",
+        "ドドゲザン",
+        "イダイトウ",
+        "ボーマンダ"
+      ],
+      "rank": 164,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
         "エルフーン",
         "メタグロス",
         "ジャラランガ",
@@ -2162,6 +2214,19 @@
         "リザードン"
       ],
       "rank": 300,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "カイリュー",
+        "フラエッテ",
+        "ゴリランダー",
+        "イダイトウ",
+        "イッカネズミ",
+        "メタグロス"
+      ],
+      "rank": 373,
       "rating": 0,
       "source": "public-pattern"
     },
