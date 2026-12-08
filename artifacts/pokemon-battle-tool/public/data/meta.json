@@ -1,7 +1,7 @@
 {
   "source": "champions-derived",
   "game": "pokemon-champions",
-  "updatedAt": "2026-12-07T01:33:22.586Z",
+  "updatedAt": "2026-12-08T06:34:53.251Z",
   "pokemon": {},
   "moves": {},
   "abilities": {},
@@ -373,6 +373,19 @@
     },
     {
       "members": [
+        "クチート",
+        "ゲッコウガ",
+        "ミミッキュ",
+        "ブリジュラス",
+        "リザードン",
+        "ガブリアス"
+      ],
+      "rank": 80,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
         "グソクムシャ",
         "サーフゴー",
         "カビゴン",
@@ -511,6 +524,19 @@
         "ピクシー"
       ],
       "rank": 111,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "ペリッパー",
+        "ラグラージ",
+        "ブリジュラス",
+        "オーロンゲ",
+        "ボーマンダ",
+        "サーフゴー"
+      ],
+      "rank": 115,
       "rating": 0,
       "source": "public-pattern"
     },
@@ -862,6 +888,19 @@
         "ゲッコウガ"
       ],
       "rank": 205,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "ヤドラン",
+        "ヤドキング",
+        "ピクシー",
+        "ドドゲザン",
+        "ガブリアス",
+        "ロトム"
+      ],
+      "rank": 206,
       "rating": 0,
       "source": "public-pattern"
     },
@@ -1244,6 +1283,19 @@
     },
     {
       "members": [
+        "ラフレシア",
+        "カエンジシ",
+        "グソクムシャ",
+        "クエスパトラ",
+        "キラフロル",
+        "アシレーヌ"
+      ],
+      "rank": 427,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
         "フラエッテ",
         "メタモン",
         "ガブリアス",
@@ -1330,6 +1382,19 @@
         "グソクムシャ"
       ],
       "rank": 517,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "ペリッパー",
+        "イダイトウ",
+        "グソクムシャ",
+        "ガメノデス",
+        "ロトム",
+        "エンペルト"
+      ],
+      "rank": 518,
       "rating": 0,
       "source": "public-pattern"
     },
@@ -1486,6 +1551,19 @@
         "エースバーン"
       ],
       "rank": 682,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "カバルドン",
+        "ボーマンダ",
+        "サーフゴー",
+        "ルカリオ",
+        "ロトム",
+        "ミミッキュ"
+      ],
+      "rank": 684,
       "rating": 0,
       "source": "public-pattern"
     },
@@ -1946,6 +2024,19 @@
     },
     {
       "members": [
+        "ジュペッタ",
+        "ブリジュラス",
+        "メガニウム",
+        "パーモット",
+        "エルレイド",
+        "イダイトウ"
+      ],
+      "rank": 942,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
         "ペリッパー",
         "ブリジュラス",
         "ラグラージ",
@@ -2058,6 +2149,19 @@
         "ヤバソチャ"
       ],
       "rank": 52,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "ゲンガー",
+        "カメックス",
+        "ジャラランガ",
+        "ウルガモス",
+        "ゴリランダー",
+        "ガオガエン"
+      ],
+      "rank": 54,
       "rating": 0,
       "source": "public-pattern"
     },
