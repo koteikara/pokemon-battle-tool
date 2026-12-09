@@ -1,7 +1,7 @@
 {
   "source": "champions-derived",
   "game": "pokemon-champions",
-  "updatedAt": "2026-12-08T06:34:53.251Z",
+  "updatedAt": "2026-12-09T04:24:11.654Z",
   "pokemon": {},
   "moves": {},
   "abilities": {},
@@ -199,6 +199,19 @@
         "カイリュー"
       ],
       "rank": 44,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "リザードン",
+        "ガブリアス",
+        "ドドゲザン",
+        "ミミッキュ",
+        "クチート",
+        "アシレーヌ"
+      ],
+      "rank": 46,
       "rating": 0,
       "source": "public-pattern"
     },
