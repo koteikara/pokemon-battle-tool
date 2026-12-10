@@ -1,7 +1,7 @@
 {
   "source": "champions-derived",
   "game": "pokemon-champions",
-  "updatedAt": "2026-12-09T04:24:11.654Z",
+  "updatedAt": "2026-12-10T08:37:57.707Z",
   "pokemon": {},
   "moves": {},
   "abilities": {},
@@ -1244,6 +1244,19 @@
     },
     {
       "members": [
+        "グソクムシャ",
+        "カバルドン",
+        "マスカーニャ",
+        "ヌメルゴン",
+        "ガブリアス",
+        "イダイトウ"
+      ],
+      "rank": 375,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
         "カバルドン",
         "ボーマンダ",
         "ギルガルド",
@@ -1882,6 +1895,19 @@
     {
       "members": [
         "ゲンガー",
+        "ルカリオ",
+        "ガブリアス",
+        "ダイケンキ",
+        "アーマーガア",
+        "ロトム"
+      ],
+      "rank": 847,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "ゲンガー",
         "マスカーニャ",
         "エルフーン",
         "アーマーガア",
@@ -2357,6 +2383,19 @@
         "ライチュウ"
       ],
       "rank": 469,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "ゲンガー",
+        "ゴリランダー",
+        "アシレーヌ",
+        "ガオガエン",
+        "タブンネ",
+        "チルタリス"
+      ],
+      "rank": 520,
       "rating": 0,
       "source": "public-pattern"
     },
