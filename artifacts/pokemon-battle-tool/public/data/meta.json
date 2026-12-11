@@ -1,7 +1,7 @@
 {
   "source": "champions-derived",
   "game": "pokemon-champions",
-  "updatedAt": "2026-12-10T08:37:57.707Z",
+  "updatedAt": "2026-12-11T09:54:01.342Z",
   "pokemon": {},
   "moves": {},
   "abilities": {},
@@ -1915,6 +1915,19 @@
         "スターミー"
       ],
       "rank": 850,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "カバルドン",
+        "ボーマンダ",
+        "ドドゲザン",
+        "メタグロス",
+        "セグレイブ",
+        "アシレーヌ"
+      ],
+      "rank": 854,
       "rating": 0,
       "source": "public-pattern"
     },
