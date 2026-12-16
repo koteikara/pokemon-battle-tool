@@ -1,7 +1,7 @@
 {
   "source": "champions-derived",
   "game": "pokemon-champions",
-  "updatedAt": "2026-12-15T14:50:57.056Z",
+  "updatedAt": "2026-12-16T09:00:45.597Z",
   "pokemon": {},
   "moves": {},
   "abilities": {},
@@ -381,6 +381,19 @@
         "カバルドン"
       ],
       "rank": 75,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "エースバーン",
+        "サザンドラ",
+        "アシレーヌ",
+        "グソクムシャ",
+        "セグレイブ",
+        "イダイトウ"
+      ],
+      "rank": 79,
       "rating": 0,
       "source": "public-pattern"
     },
@@ -1213,6 +1226,19 @@
         "ルカリオ"
       ],
       "rank": 297,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "スターミー",
+        "マフォクシー",
+        "メタグロス",
+        "イエッサン",
+        "クエスパトラ",
+        "ブリムオン"
+      ],
+      "rank": 320,
       "rating": 0,
       "source": "public-pattern"
     },
@@ -2058,6 +2084,19 @@
         "ブリジュラス"
       ],
       "rank": 912,
+      "rating": 0,
+      "source": "public-pattern"
+    },
+    {
+      "members": [
+        "ミミッキュ",
+        "ブリジュラス",
+        "ラグラージ",
+        "グソクムシャ",
+        "ペリッパー",
+        "イダイトウ"
+      ],
+      "rank": 921,
       "rating": 0,
       "source": "public-pattern"
     },
